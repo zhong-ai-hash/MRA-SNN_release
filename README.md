@@ -5,7 +5,7 @@ and Normalization in Spiking Bearing Fault Diagnosis**
 
 Jianjun Zhong and Wei Zhang
 
-Artifact version 1.0.0, frozen 2026-12-01.
+Artifact version 1.0.1, frozen 2026-12-01.
 
 This archive contains the code, split manifests, per-run records, test
 predictions, derived statistical tables, and figure scripts behind the
@@ -28,7 +28,6 @@ redistributed here (see *What is not included*).
 | `results/predictions/*.npz` | One prediction file per run (102): labels, logits, and predictions. |
 | `results/analysis/` | Confusion matrix, per-class recall, and per-condition summaries. |
 | `figures/` | The two scripts that generate the seven manuscript figures, plus their PDF/PNG output. |
-| `paper/` | The JIM manuscript source, bibliography, and Springer class/style files. |
 | `verify_artifact.py` | Dependency-free structural check; `--deep` recomputes accuracies and tables. |
 | `SHA256SUMS` | SHA-256 of every file in the archive except itself. |
 | `ARTIFACT_MANIFEST.json` | Machine-readable inventory and protocol summary. |
@@ -116,24 +115,6 @@ python figures/make_protocol_figure_jim.py
 This regenerates the six result/method figures and the measurement-chain
 figure (Fig. 1 of the manuscript). The scripts read frozen results only; they
 do not create or alter an experimental number.
-
-## Rebuild the manuscript
-
-The manuscript source is included under `paper/`. Its `\graphicspath` points to
-`../figures/`, so the source can be compiled after placing `paper/` and
-`figures/` side by side:
-
-```
-cd paper
-pdflatex main_jim.tex
-bibtex main_jim
-pdflatex main_jim.tex
-pdflatex main_jim.tex
-```
-
-The archive does not contain the final repository DOI. Insert the DOI in the
-manuscript and in `CITATION.cff` only after the immutable Zenodo record has
-been published.
 
 ## Rebuild the release
 

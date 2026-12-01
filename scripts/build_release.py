@@ -16,7 +16,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_NAME = "MRA-SNN_reproducibility_artifact_v1.0.0"
+DEFAULT_NAME = "MRA-SNN_reproducibility_artifact_v1.0.1"
 EXCLUDED_DIRS = {
     ".git",
     ".hg",
@@ -29,6 +29,7 @@ EXCLUDED_DIRS = {
     "checkpoint",
     "raw_data",
     "data_raw",
+    "paper",
 }
 EXCLUDED_SUFFIXES = {".pyc", ".pyo", ".pth", ".pt", ".ckpt", ".onnx"}
 EXCLUDED_NAMES = {
@@ -104,7 +105,7 @@ def write_manifest(files: list[Path], out_dir: Path, name: str) -> dict:
             "Probe Granularity Changes the Verdict: A Paired Ablation Study of "
             "Attention and Normalization in Spiking Bearing Fault Diagnosis"
         ),
-        "version": "1.0.0",
+        "version": "1.0.1",
         "release_date": datetime.now(timezone.utc).date().isoformat(),
         "protocol": "v2_train_val_test",
         "split": "class-stratified 55/15/30",

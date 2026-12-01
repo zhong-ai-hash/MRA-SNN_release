@@ -3,7 +3,7 @@
   "description": "<p>Code, split manifests, per-run records, test predictions, derived statistical tables, and figure scripts for a paired ablation study of attention and instance normalization in a spiking bearing-fault diagnosis network.</p><p>The archive covers 102 formal runs on a 15-class MFPT task under a class-stratified 55/15/30 protocol: 72 clean-suite runs (9 conditions x 8 seeds) and 30 noise-training runs (6 conditions x 5 seeds). Re-analysis requires only NumPy, SciPy, and Matplotlib. Retraining requires the public MFPT data and PyTorch; source data and trained checkpoints are not redistributed.</p><p>Code is MIT licensed. Results, figures, and documentation are CC BY 4.0.</p>",
   "upload_type": "software",
   "publication_date": "2026-12-01",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng",
   "access_right": "open",
   "license": "MIT",

@@ -1,7 +1,7 @@
 {
   "artifact": "Reproducibility artifact for the JIM manuscript",
   "title": "Probe Granularity Changes the Verdict: A Paired Ablation Study of Attention and Normalization in Spiking Bearing Fault Diagnosis",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_date": "2026-12-01",
   "protocol": "v2_train_val_test",
   "split": "class-stratified 55/15/30",
@@ -16,8 +16,8 @@
     "split_manifests": 8,
     "figure_pdfs": 7,
     "figure_scripts": 2,
-    "total_payload_files": 280,
-    "checksum_entries": 279
+    "total_payload_files": 276,
+    "checksum_entries": 275
   },
   "licenses": {
     "code": "MIT",
@@ -34,5 +34,5 @@
     "recomputed": "102/102 accuracies and all released tables"
   },
   "doi_status": "pending Zenodo deposit",
-  "release_archive": "MRA-SNN_reproducibility_artifact_v1.0.0.zip"
+  "release_archive": "MRA-SNN_reproducibility_artifact_v1.0.1.zip"
 }
