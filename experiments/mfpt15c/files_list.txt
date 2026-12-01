@@ -1,0 +1,15 @@
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/baseline_1.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/OuterRaceFault_vload_1.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/OuterRaceFault_vload_2.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/OuterRaceFault_vload_3.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/OuterRaceFault_vload_4.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/OuterRaceFault_vload_5.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/test_data/OuterRaceFault_vload_6.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/test_data/OuterRaceFault_vload_7.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/InnerRaceFault_vload_1.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/InnerRaceFault_vload_2.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/InnerRaceFault_vload_3.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/InnerRaceFault_vload_4.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/train_data/InnerRaceFault_vload_5.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/test_data/InnerRaceFault_vload_6.mat
+../../../data/MFPT轴承故障数据集_MathWorks镜像版/RollingElementBearingFaultDiagnosis-Data-master/test_data/InnerRaceFault_vload_7.mat

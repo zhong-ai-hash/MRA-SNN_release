@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the archived version and the manuscript."
+type: software
+title: "Reproducibility artifact for: Probe Granularity Changes the Verdict: A Paired Ablation Study of Attention and Normalization in Spiking Bearing Fault Diagnosis"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Zhong
+    given-names: Jianjun
+    affiliation: "School of Intelligent Manufacturing, Guangdong University of Science and Technology, Dongguan 523668, China"
+  - family-names: Zhang
+    given-names: Wei
+    affiliation: "School of Intelligent Manufacturing and Electrical Engineering, Guangzhou Institute of Science and Technology, Guangzhou 510540, China"
+keywords:
+  - spiking neural network
+  - bearing fault diagnosis
+  - ablation study
+  - attention
+  - instance normalization
+  - reproducibility
+abstract: >-
+  Code, split manifests, per-run records, test predictions, derived statistical
+  tables, and figure scripts for a paired ablation study of attention and
+  instance normalization in a spiking bearing-fault diagnosis network. The
+  archive covers 102 formal runs on a 15-class MFPT task under a
+  class-stratified 55/15/30 protocol.
+# doi: add the Zenodo DOI after the deposit is published

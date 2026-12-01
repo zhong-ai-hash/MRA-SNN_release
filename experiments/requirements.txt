@@ -1,0 +1,7 @@
+# 必需
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.5      # networks.py: import matplotlib.pyplot as plt
+# 可选：仅官方 train.py / make_dataset.py 需要，本项目训练脚本不用
+# torchvision>=0.15

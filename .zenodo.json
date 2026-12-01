@@ -1,0 +1,29 @@
+{
+  "title": "Reproducibility artifact for: Probe Granularity Changes the Verdict: A Paired Ablation Study of Attention and Normalization in Spiking Bearing Fault Diagnosis",
+  "description": "<p>Code, split manifests, per-run records, test predictions, derived statistical tables, and figure scripts for a paired ablation study of attention and instance normalization in a spiking bearing-fault diagnosis network.</p><p>The archive covers 102 formal runs on a 15-class MFPT task under a class-stratified 55/15/30 protocol: 72 clean-suite runs (9 conditions x 8 seeds) and 30 noise-training runs (6 conditions x 5 seeds). Re-analysis requires only NumPy, SciPy, and Matplotlib. Retraining requires the public MFPT data and PyTorch; source data and trained checkpoints are not redistributed.</p><p>Code is MIT licensed. Results, figures, and documentation are CC BY 4.0.</p>",
+  "upload_type": "software",
+  "publication_date": "2026-12-01",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Zhong, Jianjun",
+      "affiliation": "School of Intelligent Manufacturing, Guangdong University of Science and Technology, Dongguan 523668, China"
+    },
+    {
+      "name": "Zhang, Wei",
+      "affiliation": "School of Intelligent Manufacturing and Electrical Engineering, Guangzhou Institute of Science and Technology, Guangzhou 510540, China"
+    }
+  ],
+  "keywords": [
+    "spiking neural network",
+    "bearing fault diagnosis",
+    "ablation study",
+    "attention",
+    "instance normalization",
+    "reproducibility"
+  ],
+  "notes": "Code: MIT. Results, figures, and documentation: CC BY 4.0. MFPT source data are not included and remain under the terms of the MFPT repository."
+}

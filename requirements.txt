@@ -1,0 +1,7 @@
+# Re-analysis and figure regeneration (CPU only)
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.5
+
+# Retraining only
+torch>=2.0
